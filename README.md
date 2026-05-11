@@ -1,7 +1,7 @@
 # 🎬 Cinema Cidade
 
 <p align="center">
-  <a href="https://cinema-delberss.vercel.app/" target="_blank">
+  <a href="https://my-cinema-delberss.vercel.app/" target="_blank">
     <img src="./public/images/preview.png" alt="Preview" width="600" />
   </a>
 </p>
@@ -9,7 +9,7 @@
 
 > Plataforma moderna e responsiva para venda de ingressos de cinema, desenvolvida com **React**, **TypeScript**, **Zustand**  e **Material UI**.
 
-🔗 **Acesse online:** [cinema-delberss.vercel.app](https://cinema-delberss.vercel.app/)
+🔗 **Acesse online:** [https://my-cinema-delberss.vercel.app/](https://my-cinema-delberss.vercel.app/)
 
 ---
 
